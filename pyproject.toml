@@ -67,3 +67,8 @@ markers = [
     "markdown: markdown documentation tests",
     "benchmark: performance benchmark tests",
 ]
+
+[tool.ruff.lint]
+# Ruff's default rule set before 0.17, which widened the defaults.
+# Pinned here so linting does not change with ruff upgrades.
+select = ["E4", "E7", "E9", "F"]
