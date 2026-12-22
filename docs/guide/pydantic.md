@@ -292,7 +292,7 @@ class FutureEvent(BaseModel):
         return v
 
 # This works
-event = FutureEvent(name="Future Event", date="2026-01-15")
+event = FutureEvent(name="Future Event", date="2099-01-15")
 
 # This raises validation error
 try:
